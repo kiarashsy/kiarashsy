@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=سلام+👋+من+کیارش+سیفی+هستم;Full+Stack+Web+Developer;Python+%7C+C%2B%2B+%7C+JavaScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Hello+👋+I'm+Kiarash+Seyfi;Full+Stack+Web+Developer;Python+%7C+C%2B%2B+%7C+JavaScript" alt="Typing SVG" />
 </div>
 
 ---
@@ -19,34 +19,34 @@
 
 ---
 
-### 🏠 درباره من
-- 📍 اهل **استان اردبیل، ایران** 🇮🇷
-- 💻 برنامه‌نویس **فول‌استک وب**
-- 💜 عاشق **++C** (اولین عشقم تو دنیای برنامه‌نویسی!) و **پایتون**
-- 🌱 همیشه در حال یادگیری تکنولوژی‌های جدید
-- 🎯 هدفم: نوشتن کد تمیز و ساختن محصولات کاربردی
+### 🏠 About Me
+- 📍 From **Ardabil, Iran** 🇮🇷
+- 💻 **Full Stack Web** Developer
+- 💜 Passionate about **C++** (My first love in programming!) & **Python**
+- 🌱 Always learning new technologies
+- 🎯 Goal: Clean code & building useful products
 
 ---
 
-### 🎮 ⚡ فکت جالب درباره من
+### 🎮 ⚡ Fun Facts About Me
 
 <details>
-  <summary>👈 کلیک کن تا ببینی!</summary>
+  <summary>👈 Click to reveal!</summary>
   <br>
   <ul>
-    <li>💜 <b>++C</b> اولین زبانی بود که عاشقش شدم</li>
-    <li>🌙 بهترین کدهارو نصف شب می‌زنم!</li>
-    <li>🎮 تو اوقات فراغت بازی‌های استراتژیک بازی می‌کنم</li>
-    <li>📚 همیشه یه کتاب آموزشی تو لیست مطالعه‌ام هست</li>
-    <li>💡 به Clean Code و معماری نرم‌افزار اهمیت زیادی می‌دم</li>
+    <li>💜 <b>C++</b> was the first language I fell in love with</li>
+    <li>🌙 I write my best code late at night!</li>
+    <li>🎮 I enjoy playing strategy games in my free time</li>
+    <li>📚 There's always a programming book on my reading list</li>
+    <li>💡 I care deeply about Clean Code & software architecture</li>
   </ul>
 </details>
 
 ---
 
-### 🛠️ تکنولوژی‌ها و ابزارها
+### 🛠️ Tech Stack
 
-#### 💻 زبان‌های برنامه‌نویسی
+#### 💻 Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -54,41 +54,34 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### 🌐 فرانت‌اند
+#### 🌐 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-#### ⚙️ بک‌اند
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+#### ⚙️ Backend
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-#### 🗄️ پایگاه داده
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+#### 🗄️ Database
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 
-#### 🔧 ابزارها
+#### 🔧 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
-
-  ### 📊 آمار گیت‌هاب
+<div align="center">
+  
+  ### 📊 GitHub Stats
   
   <img src="https://github-readme-stats.vercel.app/api?username=kiarashsy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&icon_color=9D4EDD&text_color=FFFFFF" alt="GitHub Stats" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiarashsy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&text_color=FFFFFF" alt="Top Languages" height="180" />
@@ -101,9 +94,9 @@
 
 <div align="center">
   
-  ### 👁️ بازدید از پروفایل
+  ### 👁️ Profile Views
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=kiarashsy&color=9D4EDD&style=flat-square&label=👁️+تعداد+بازدید)
+  ![Profile Views](https://komarev.com/ghpvc/?username=kiarashsy&color=9D4EDD&style=flat-square&label=👁️+Profile+Views)
   
 </div>
 
@@ -111,12 +104,12 @@
 
 <div align="center">
   
-  ### 💬 نقل قول تصادفی برنامه‌نویسی
+  ### 💬 Random Dev Quote
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
   
   <br>
   
-  <h3>💡 "یادبگیر ، کد بزن ، تکرار کن"</h3>
+  <h3>💡 "Learn, Code, Repeat!"</h3>
   
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0033,100:9D4EDD&height=120&section=footer" width="100%" />
   
